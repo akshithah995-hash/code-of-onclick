@@ -1,0 +1,183 @@
+html code:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Animals List Section -->
+<div id="animalsSection" class="container">
+    <h1 class="title">Animals</h1>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1595433562696-b1a6c42e86e7" class="image">
+            <button class="btn" onclick="showDetails('turtleSection')">View Details</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d" class="image">
+            <button class="btn" onclick="showDetails('koalaSection')">View Details</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1552410260-0fd9b577afa6" class="image">
+            <button class="btn" onclick="showDetails('kangarooSection')">View Details</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1549366021-9f761d450615" class="image">
+            <button class="btn" onclick="showDetails('lionSection')">View Details</button>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- Turtle Details -->
+<div id="turtleSection" class="details">
+    <img src="https://images.unsplash.com/photo-1595433562696-b1a6c42e86e7" class="detailsImg">
+    <h2>Sea Turtle</h2>
+    <p>Sea turtles are reptiles of the order Testudines.</p>
+    <button class="btn" onclick="goBack()">Back</button>
+</div>
+
+<!-- Koala Details -->
+<div id="koalaSection" class="details">
+    <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d" class="detailsImg">
+    <h2>Koala</h2>
+    <p>Koalas are native to Australia.</p>
+    <button class="btn" onclick="goBack()">Back</button>
+</div>
+
+<!-- Kangaroo Details -->
+<div id="kangarooSection" class="details">
+    <img src="https://images.unsplash.com/photo-1552410260-0fd9b577afa6" class="detailsImg">
+    <h2>Kangaroo</h2>
+    <p>Kangaroos are large marsupials found in Australia.</p>
+    <button class="btn" onclick="goBack()">Back</button>
+</div>
+
+<!-- Lion Details -->
+<div id="lionSection" class="details">
+    <img src="https://images.unsplash.com/photo-1549366021-9f761d450615" class="detailsImg">
+    <h2>Lion</h2>
+    <p>Lions have sharp eyesight and are excellent hunters.</p>
+    <button class="btn" onclick="goBack()">Back</button>
+</div>
+
+
+<script>
+
+function showDetails(sectionId)
+{
+    document.getElementById("animalsSection").style.display = "none";
+
+    document.getElementById("turtleSection").style.display = "none";
+    document.getElementById("koalaSection").style.display = "none";
+    document.getElementById("kangarooSection").style.display = "none";
+    document.getElementById("lionSection").style.display = "none";
+
+    document.getElementById(sectionId).style.display = "block";
+}
+
+function goBack()
+{
+    document.getElementById("animalsSection").style.display = "block";
+
+    document.getElementById("turtleSection").style.display = "none";
+    document.getElementById("koalaSection").style.display = "none";
+    document.getElementById("kangarooSection").style.display = "none";
+    document.getElementById("lionSection").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
+
+CSS code:
+
+body
+{
+    background-color: #0f172a;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+}
+
+.container
+{
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.title
+{
+    color: white;
+    margin-bottom: 15px;
+}
+
+.grid
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.card
+{
+    text-align: center;
+}
+
+.image
+{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.btn
+{
+    background-color: #38bdf8;
+    border: none;
+    padding: 8px;
+    margin-top: 5px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover
+{
+    background-color: #0ea5e9;
+}
+
+.details
+{
+    display: none;
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+.detailsImg
+{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+h2, p
+{
+    color: white;
+}
+
